@@ -133,7 +133,7 @@ export function oxlintReactPreset() {
 			"react/refs": "warn",
 			// "react/require-render-return": "off", // Not applicable to function components.
 			"react/rule-suppression": "warn",
-			// "react/rules-of-hooks": "off,
+			// "react/rules-of-hooks": "off",
 			"react/self-closing-comp": "warn",
 			"react/set-state-in-effect": "warn",
 			"react/set-state-in-render": "warn",
@@ -146,17 +146,6 @@ export function oxlintReactPreset() {
 			"react/use-memo": "warn",
 			"react/void-dom-elements-no-children": "warn",
 			"react/void-use-memo": "warn",
-			// "typescript/no-restricted-types": [
-			// 	"warn",
-			// 	{
-			// 		types: {
-			// 			ReactNode: {
-			// 				message: "Please use `Renderable` instead of `ReactNode`.",
-			// 				use: "Renderable",
-			// 			},
-			// 		},
-			// 	},
-			// ],
 		},
 	} as const satisfies OxlintConfig
 }
