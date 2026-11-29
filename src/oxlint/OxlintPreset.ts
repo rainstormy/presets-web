@@ -108,7 +108,7 @@ export function oxlintPreset() {
 			"eslint/no-extend-native": "warn",
 			"eslint/no-extra-bind": "warn",
 			"eslint/no-extra-boolean-cast": "warn",
-			"eslint/no-extra-label": "warn", // Superseded by `eslint/no-labels`.
+			// "eslint/no-extra-label": "off", // Superseded by `eslint/no-labels`.
 			// "eslint/no-fallthrough": "off", // Superseded by `noFallthroughCasesInSwitch` in TypeScript.
 			"eslint/no-func-assign": "warn",
 			"eslint/no-global-assign": "warn",
@@ -239,7 +239,12 @@ export function oxlintPreset() {
 			// "eslint/require-await": "off",
 			"eslint/require-unicode-regexp": "warn",
 			"eslint/require-yield": "warn",
-			"eslint/sort-imports": ["warn", { ignoreDeclarationSort: true }], // Superseded by Oxfmt.
+			"eslint/sort-imports": [
+				"warn",
+				{
+					ignoreDeclarationSort: true, // Superseded by Oxfmt.
+				},
+			],
 			// "eslint/sort-keys": "off",
 			// "eslint/sort-vars": "off",
 			"eslint/symbol-description": "warn",
