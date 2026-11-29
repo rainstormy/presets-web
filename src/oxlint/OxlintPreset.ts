@@ -1,4 +1,5 @@
 import type { OxlintConfig, OxlintOverride } from "oxlint"
+import { oxlintNoUnusedVarsOptions } from "#oxlint/OxlintNoUnusedVarsOptions.ts"
 import { oxlintRestrictedImportPatterns } from "#oxlint/OxlintRestrictedImportPattern.ts"
 
 /**
@@ -189,20 +190,7 @@ export function oxlintPreset() {
 			"eslint/no-unused-expressions": "warn",
 			// "eslint/no-unused-labels": "off", // Superseded by `eslint/no-labels`.
 			"eslint/no-unused-private-class-members": "warn",
-			"eslint/no-unused-vars": [
-				"warn",
-				{
-					args: "all",
-					argsIgnorePattern: "^_[A-Za-z0-9]",
-					caughtErrors: "all",
-					caughtErrorsIgnorePattern: "^_[A-Za-z0-9]",
-					destructuredArrayIgnorePattern: "^_[A-Za-z0-9]",
-					varsIgnorePattern: "^_[A-Za-z0-9]",
-					fix: { imports: "safe-fix", variables: "suggestion" },
-					reportUsedIgnorePattern: true,
-					reportVarsOnlyUsedAsTypes: true,
-				},
-			],
+			"eslint/no-unused-vars": ["warn", oxlintNoUnusedVarsOptions()],
 			// "eslint/no-use-before-define": "off",
 			"eslint/no-useless-assignment": "warn",
 			"eslint/no-useless-backreference": "warn",
