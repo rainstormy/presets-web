@@ -118,7 +118,7 @@ import { defineOxlintConfig } from "@rainstormy/presets-web/oxlint"
 export default defineOxlintConfig()
 ```
 
-Specifically for the `eslint/no-restricted-imports` rule, you can also use the `oxlintRestrictedImportPatterns()` helper function:
+Specifically for the `eslint/no-restricted-imports` rule, you can use the `oxlintRestrictedImportPatterns()` helper function:
 
 ```ts
 import { defineOxlintConfig, oxlintRestrictedImportPatterns } from "@rainstormy/presets-web/oxlint"
@@ -137,6 +137,21 @@ export default defineOxlintConfig({
           allowTests: true,
         }),
       },
+    ],
+  },
+})
+```
+
+Specifically for the `eslint/no-unused-vars` rule, you can use the `oxlintNoUnusedVarsOptions()` helper function:
+
+```ts
+import { defineOxlintConfig, oxlintNoUnusedVarsOptions } from "@rainstormy/presets-web/oxlint"
+
+export default defineOxlintConfig({
+  rules: {
+    "eslint/no-unused-vars": [
+      "warn",
+      oxlintNoUnusedVarsOptions({ allowUsingIgnorableNames: true }),
     ],
   },
 })

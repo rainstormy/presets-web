@@ -16,7 +16,7 @@ export function oxlintReactRouterPreset() {
  */
 function overrideRoutes() {
 	return {
-		files: ["**/src/routes/**.tsx", "**/src/root.tsx"],
+		files: ["**/src/routes/**/*.tsx", "**/src/root.tsx"],
 		rules: {
 			"eslint/no-restricted-exports": "off", // Allow default exports of routes.
 			"react/only-export-components": [

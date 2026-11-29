@@ -118,18 +118,6 @@ function overrideLayouts() {
 					],
 				},
 			],
-			// "typescript/no-restricted-types": [
-			// 	"warn",
-			// 	{
-			// 		types: {
-			// 			Suspendable: {
-			// 				message:
-			// 					"Layout components must not be async, as it interferes with some routing optimisations done by Next.js. Use `Renderable` instead of `Suspendable`.",
-			// 				use: "Renderable",
-			// 			},
-			// 		},
-			// 	},
-			// ],
 		},
 	} as const satisfies OxlintOverride
 }

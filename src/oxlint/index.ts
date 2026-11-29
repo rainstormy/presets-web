@@ -1,5 +1,6 @@
 export { defineOxlintConfig } from "#oxlint/DefineOxlintConfig.ts"
 export { oxlintNextjsPreset } from "#oxlint/OxlintNextjsPreset.ts"
+export { oxlintNoUnusedVarsOptions } from "#oxlint/OxlintNoUnusedVarsOptions.ts"
 export { oxlintPreset } from "#oxlint/OxlintPreset.ts"
 export { oxlintReactPreset } from "#oxlint/OxlintReactPreset.ts"
 export { oxlintReactRouterPreset } from "#oxlint/OxlintReactRouterPreset.ts"

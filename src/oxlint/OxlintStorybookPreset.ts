@@ -1,4 +1,5 @@
 import type { OxlintConfig, OxlintOverride } from "oxlint"
+import { oxlintNoUnusedVarsOptions } from "#oxlint/OxlintNoUnusedVarsOptions.ts"
 import { oxlintRestrictedImportPatterns } from "#oxlint/OxlintRestrictedImportPattern.ts"
 
 /**
@@ -48,7 +49,12 @@ function overrideStories() {
 					}),
 				},
 			],
-			"eslint/no-unused-vars": ["warn", { reportUsedIgnorePattern: false }],
+			"eslint/no-unused-vars": [
+				"warn",
+				oxlintNoUnusedVarsOptions({
+					allowUsingIgnorableNames: true, // Allow leading underscores in stories, which is needed when the story name starts with a digit.
+				}),
+			],
 			"react/rules-of-hooks": "off", // Allow hooks in `render` components.
 		},
 	} as const satisfies OxlintOverride
