@@ -1,7 +1,9 @@
 export function deepMerge<Source extends object>(
 	source: Source,
 	overrides: Partial<Source>,
+	options?: { appendArrays: boolean },
 ): Source {
+	const appendArrays = options?.appendArrays ?? true
 	const merged: Source = { ...source }
 
 	for (const key in overrides) {
@@ -9,10 +11,10 @@ export function deepMerge<Source extends object>(
 			const a = merged[key]
 			const b = overrides[key] as Source[typeof key]
 
-			if (Array.isArray(a) && Array.isArray(b)) {
+			if (appendArrays && Array.isArray(a) && Array.isArray(b)) {
 				merged[key] = [...a, ...b] as Source[typeof key]
-			} else if (isObject(a) && isObject(b)) {
-				merged[key] = deepMerge(a, b)
+			} else if (isObject(a) && isObject(b) && !Array.isArray(a) && !Array.isArray(b)) {
+				merged[key] = deepMerge(a, b, { appendArrays: false })
 			} else {
 				merged[key] = b
 			}
