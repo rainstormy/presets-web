@@ -40,17 +40,16 @@ catalog:
   # https://viteplus.dev
   vite-plus: 1.8.0
 
-  # Vitest is a unit testing framework.
-  # It is also provided by Vite+, but IDE tooling (such as the test runner in IntelliJ IDEA) currently expects the Vitest CLI to exist on the PATH.
-  # https://vitest.dev
-  vitest: 5.0.3
-
 # Let some packages bypass the minimum release age requirement to allow urgent security upgrades to be installed despite being less than 3 days old.
 minimumReleaseAgeExclude:
   - '@rainstormy/comet@2.0.0-rc.2'
 
 # Disallow all script execution during package installation.
 allowBuilds: {}
+
+# Expose the Vitest distribution provided by Vite+, allowing the test runner in IntelliJ IDEA to find the Vitest CLI and preserving imports from the `vitest` module.
+publicHoistPattern:
+  - vitest
 
 # Be very strict about third-party dependencies to reduce the risk of supply chain attacks.
 # https://pnpm.io/blog/2025/12/05/newsroom-npm-supply-chain-security
@@ -66,4 +65,3 @@ overrides:
   oxfmt: 'catalog:'
   oxlint: 'catalog:'
   oxlint-tsgolint: 'catalog:'
-  vitest: 'catalog:'
