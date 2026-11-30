@@ -25,7 +25,7 @@ catalog:
 
   # This Oxlint plugin provides type-aware linting rules.
   # https://github.com/oxc-project/tsgolint
-  oxlint-tsgolint: 7.0.2005
+  oxlint-tsgolint: 7.0.2009
 
   # publint is a linter of npm package manifests.
   # https://publint.dev/docs
