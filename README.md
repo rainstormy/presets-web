@@ -31,6 +31,11 @@ For [Vite+](https://viteplus.dev/guide/package-management):
 vp add --save-dev @rainstormy/presets-web typescript vite-plus
 ```
 
+> [!NOTE]
+> `oxlint-tsgolint` is required for type-aware linting with plain Oxlint.
+>
+> Vite+ does not need `oxlint-tsgolint`, as it bundles its own type-aware linting backend in `tsrs`.
+
 ## Usage
 
 ```shell
