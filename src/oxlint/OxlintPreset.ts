@@ -339,6 +339,7 @@ export function oxlintPreset() {
 			// "typescript/no-unsafe-argument": "off", // Superseded by `typescript/no-explicit-any`.
 			// "typescript/no-unsafe-assignment": "off", // Superseded by `typescript/no-explicit-any`.
 			// "typescript/no-unsafe-call": "off", // Superseded by `typescript/no-explicit-any`.
+			// "typescript/no-unsafe-class-instance-assignment": "warn", // TODO: Not yet supported by `tsrs`, bundled by Vite+.
 			"typescript/no-unsafe-declaration-merging": "warn",
 			// "typescript/no-unsafe-enum-assignment": "off", // Not applicable with `erasableSyntaxOnly` in TypeScript.
 			// "typescript/no-unsafe-enum-comparison": "off", // Not applicable with `erasableSyntaxOnly` in TypeScript.

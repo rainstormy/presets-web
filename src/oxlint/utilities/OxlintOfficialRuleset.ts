@@ -18,7 +18,7 @@ aria-activedescendant-has-tabindex\tjsx-a11y\tcorrectness\t\t\tv0.2.1
 aria-props\tjsx-a11y\tcorrectness\t\t🛠️\tv0.0.22
 aria-proptypes\tjsx-a11y\tcorrectness\t\t\tv1.36.0
 aria-role\tjsx-a11y\tcorrectness\t\t\tv0.1.1
-aria-unsupported-elements\tjsx-a11y\tcorrectness\t\t🛠️\tv0.1.1
+aria-unsupported-elements\tjsx-a11y\tcorrectness\t\t🛠️ 💡\tv0.1.1
 array-callback-return\teslint\tpedantic\t\t🚧\tv0.0.3
 array-type\ttypescript\tstyle\t\t🛠️\tv0.2.8
 arrow-body-style\teslint\tstyle\t\t🛠️\tv1.4.0
@@ -33,7 +33,7 @@ bad-match-all-arg\toxc\tcorrectness\t✅\t\tv1.76.0
 bad-min-max-func\toxc\tcorrectness\t✅\t\tv0.0.3
 bad-object-literal-comparison\toxc\tcorrectness\t✅\t\tv0.1.1
 bad-replace-all-arg\toxc\tcorrectness\t✅\t\tv0.0.22
-ban-ts-comment\ttypescript\tpedantic\t\t🛠️\tv0.0.8
+ban-ts-comment\ttypescript\tpedantic\t\t💡\tv0.0.8
 ban-tslint-comment\ttypescript\tstyle\t\t🛠️\tv0.2.9
 ban-types\ttypescript\tpedantic\t\t\tv0.0.14
 block-scoped-var\teslint\tsuspicious\t\t\tv0.16.9
@@ -60,7 +60,7 @@ consistent-empty-array-spread\tunicorn\tpedantic\t\t💡\tv0.10.1
 consistent-existence-index-check\tunicorn\tstyle\t\t🛠️\tv0.12.0
 consistent-function-scoping\tunicorn\tsuspicious\t\t🚧\tv0.8.0
 consistent-generic-constructors\ttypescript\tstyle\t\t🛠️\tv0.14.0
-consistent-indexed-object-style\ttypescript\tstyle\t\t🛠️\tv0.4.2
+consistent-indexed-object-style\ttypescript\tstyle\t\t🛠️ 💡\tv0.4.2
 consistent-return💭\ttypescript\tsuspicious\t\t\tv0.0.8
 consistent-template-literal-escape\tunicorn\tstyle\t\t🛠️\tv1.60.0
 consistent-test-filename\tvitest\tstyle\t\t\tv1.36.0
@@ -94,7 +94,7 @@ erasing-op\toxc\tcorrectness\t✅\t⚠️ 🛠️\tv0.1.1
 error-boundaries\treact\tcorrectness\t\t\tv1.79.0
 error-message\tunicorn\tstyle\t\t\tv0.0.14
 escape-case\tunicorn\tpedantic\t\t🛠️\tv0.0.19
-exhaustive-deps\treact\tcorrectness\t\t⚠️ 🛠 💡\tv0.12.0
+exhaustive-deps\treact\tcorrectness\t\t⚠️ 💡\tv0.12.0
 exhaustive-effect-dependencies\treact\tsuspicious\t\t\tv1.79.0
 expect-expect\tjest\tcorrectness\t\t\tv0.0.12
 expect-expect\tvitest\tcorrectness\t\t\tv0.0.12
@@ -209,9 +209,9 @@ no-alias-methods\tvitest\tstyle\t\t🛠️\tv0.0.12
 no-amd\timport\trestriction\t\t\tv0.0.16
 no-anonymous-default-export\timport\tstyle\t\t\tv0.15.14
 no-anonymous-default-export\tunicorn\trestriction\t\t🚧\tv0.3.3
-no-aria-hidden-on-focusable\tjsx-a11y\tcorrectness\t\t🛠️\tv0.0.22
+no-aria-hidden-on-focusable\tjsx-a11y\tcorrectness\t\t💡\tv0.0.22
 no-array-callback-reference\tunicorn\tpedantic\t\t🚧\tv1.19.0
-no-array-constructor\teslint\tpedantic\t\t🛠️\tv0.0.3
+no-array-constructor\teslint\tpedantic\t\t🛠️ 💡\tv0.0.3
 no-array-delete💭\ttypescript\tcorrectness\t✅\t💡\tv1.12.0
 no-array-fill-with-reference-type\tunicorn\tsuspicious\t\t\tv1.70.0
 no-array-for-each\tunicorn\trestriction\t\t🚧\tv0.0.19
@@ -290,7 +290,7 @@ no-direct-mutation-state\treact\tcorrectness\t\t\tv0.2.0
 no-disabled-tests\tjest\tcorrectness\t\t\tv0.0.7
 no-disabled-tests\tvitest\tcorrectness\t\t\tv0.0.7
 no-distracting-elements\tjsx-a11y\tcorrectness\t\t\tv0.0.22
-no-div-regex\teslint\trestriction\t\t🛠️\tv0.4.2
+no-div-regex\teslint\trestriction\t\t💡\tv0.4.2
 no-document-cookie\tunicorn\trestriction\t\t\tv0.0.18
 no-document-import-in-page\tnextjs\tcorrectness\t\t\tv0.2.1
 no-done-callback\tjest\tstyle\t\t🚧\tv0.0.13
@@ -339,7 +339,7 @@ no-focused-tests\tjest\tcorrectness\t\t💡\tv0.0.8
 no-focused-tests\tvitest\tcorrectness\t\t💡\tv0.0.8
 no-for-in-array💭\ttypescript\tcorrectness\t✅\t\tv1.12.0
 no-func-assign\teslint\tcorrectness\t✅\t\tv0.0.3
-no-generated-empty-object-type💭\ttypescript\tsuspicious\t\t\tvnext
+no-generated-empty-object-type💭\ttypescript\tsuspicious\t\t\tv1.86.0
 no-global-assign\teslint\tcorrectness\t✅\t\tv0.0.7
 no-head-element\tnextjs\tcorrectness\t\t\tv0.2.1
 no-head-import-in-document\tnextjs\tcorrectness\t\t\tv0.2.0
@@ -351,14 +351,14 @@ no-identical-title\tjest\tstyle\t\t\tv0.0.14
 no-identical-title\tvitest\tstyle\t\t\tv0.0.14
 no-img-element\tnextjs\tcorrectness\t\t🚧\tv0.2.0
 no-immediate-mutation\tunicorn\tpedantic\t\t🚧\tv1.35.0
-no-implicit-coercion\teslint\tstyle\t\t🛠️\tv1.33.0
+no-implicit-coercion\teslint\tstyle\t\t🛠️ 💡\tv1.33.0
 no-implicit-globals\teslint\trestriction\t\t\tv1.65.0
 no-implied-eval\teslint\tsuspicious\t\t\tv1.66.0
 no-implied-eval💭\ttypescript\tcorrectness\t✅\t\tv1.12.0
 no-import-assign\teslint\tcorrectness\t✅\t\tv0.0.5
 no-import-compiler-macros\tvue\trestriction\t\t⚠️ 🛠️\tv1.21.0
 no-import-node-test\tvitest\tstyle\t\t💡\tv0.7.0
-no-import-type-side-effects\ttypescript\trestriction\t\t🛠️\tv0.5.0
+no-import-type-side-effects\ttypescript\trestriction\t\t💡\tv0.5.0
 no-importing-vitest-globals\tvitest\tstyle\t\t🛠️\tv1.49.0
 no-inferrable-types\ttypescript\tstyle\t\t💡\tv0.14.0
 no-inline-comments\teslint\tpedantic\t\t\tv1.34.0
@@ -425,9 +425,9 @@ no-new-func\teslint\tstyle\t\t\tv0.9.2
 no-new-native-nonconstructor\teslint\tcorrectness\t✅\t\tv0.3.3
 no-new-require\tnode\trestriction\t\t\tv0.10.0
 no-new-statics\tpromise\tcorrectness\t\t🛠️\tv0.6.1
-no-new-wrappers\teslint\tpedantic\t\t🛠️\tv0.2.10
+no-new-wrappers\teslint\tpedantic\t\t💡\tv0.2.10
 no-nodejs-modules\timport\tstyle\t\t\tv1.43.0
-no-non-null-asserted-nullish-coalescing\ttypescript\trestriction\t\t💡\tv0.5.0
+no-non-null-asserted-nullish-coalescing\ttypescript\tsuspicious\t\t💡\tv0.5.0
 no-non-null-asserted-optional-chain\ttypescript\tcorrectness\t✅\t💡\tv0.0.6
 no-non-null-assertion\ttypescript\trestriction\t\t🚧\tv0.5.0
 no-noninteractive-element-interactions\tjsx-a11y\tcorrectness\t\t\tv1.65.0
@@ -455,7 +455,7 @@ no-redeclare\teslint\tpedantic\t\t\tv0.0.13
 no-redundant-roles\tjsx-a11y\tcorrectness\t\t🛠️\tv0.2.1
 no-redundant-should-component-update\treact\tstyle\t\t\tv1.33.0
 no-redundant-type-constituents💭\ttypescript\tcorrectness\t✅\t\tv1.12.0
-no-regex-spaces\teslint\trestriction\t\t🛠️\tv0.0.18
+no-regex-spaces\teslint\trestriction\t\t💡\tv0.0.18
 no-relative-parent-imports\timport\trestriction\t\t\tv1.43.0
 no-render-return-value\treact\tcorrectness\t\t\tv0.0.15
 no-require-imports\ttypescript\trestriction\t\t🚧\tv0.13.0
@@ -486,7 +486,7 @@ no-set-state\treact\tstyle\t\t\tv0.5.2
 no-setter-return\teslint\tcorrectness\t✅\t\tv0.0.3
 no-shadow\teslint\tsuspicious\t\t\tv1.48.0
 no-shadow-restricted-names\teslint\tcorrectness\t✅\t\tv0.0.3
-no-shared-component-data\tvue\tcorrectness\t\t🚧\tv1.67.0
+no-shared-component-data\tvue\tcorrectness\t\t💡\tv1.67.0
 no-side-effects-in-computed-properties\tvue\tcorrectness\t\t\tv1.70.0
 no-single-promise-in-promise-methods\tunicorn\tcorrectness\t✅\t🛠️\tv0.2.18
 no-sparse-arrays\teslint\tcorrectness\t✅\t\tv0.0.4
@@ -539,8 +539,8 @@ no-unnecessary-type-assertion💭\ttypescript\tsuspicious\t\t🛠️\tv1.12.0
 no-unnecessary-type-constraint\ttypescript\tsuspicious\t\t💡\tv0.0.6
 no-unnecessary-type-conversion💭\ttypescript\tsuspicious\t\t💡\tv1.49.0
 no-unnecessary-type-parameters💭\ttypescript\tsuspicious\t\t💡\tv1.49.0
-no-unneeded-async-expect-function\tjest\tstyle\t\t🛠️\tv1.39.0
-no-unneeded-async-expect-function\tvitest\tstyle\t\t🛠️\tv1.39.0
+no-unneeded-async-expect-function\tjest\tstyle\t\t💡\tv1.39.0
+no-unneeded-async-expect-function\tvitest\tstyle\t\t💡\tv1.39.0
 no-unneeded-ternary\teslint\tsuspicious\t\t⚠️ 🛠️\tv0.15.12
 no-unreachable\teslint\tcorrectness\t✅\t\tv0.4.4
 no-unreachable-loop\teslint\tnursery\t\t\tv1.79.0
@@ -550,13 +550,14 @@ no-unsafe\treact\tcorrectness\t\t\tv1.35.0
 no-unsafe-argument💭\ttypescript\tpedantic\t\t\tv1.12.0
 no-unsafe-assignment💭\ttypescript\tpedantic\t\t\tv1.12.0
 no-unsafe-call💭\ttypescript\tpedantic\t\t\tv1.12.0
+no-unsafe-class-instance-assignment💭\ttypescript\tsuspicious\t\t\tv1.95.0
 no-unsafe-declaration-merging\ttypescript\tcorrectness\t✅\t\tv0.0.11
-no-unsafe-enum-assignment💭\ttypescript\tsuspicious\t\t\tvnext
+no-unsafe-enum-assignment💭\ttypescript\tsuspicious\t\t\tv1.90.0
 no-unsafe-enum-comparison💭\ttypescript\tsuspicious\t\t💡\tv1.12.0
 no-unsafe-finally\teslint\tcorrectness\t✅\t\tv0.0.5
 no-unsafe-function-type\ttypescript\tpedantic\t\t\tv0.11.1
 no-unsafe-member-access💭\ttypescript\tpedantic\t\t\tv1.12.0
-no-unsafe-negation\teslint\tcorrectness\t✅\t🛠️\tv0.0.3
+no-unsafe-negation\teslint\tcorrectness\t✅\t💡\tv0.0.3
 no-unsafe-optional-chaining\teslint\tcorrectness\t✅\t\tv0.0.5
 no-unsafe-return💭\ttypescript\tpedantic\t\t\tv1.12.0
 no-unsafe-type-assertion💭\ttypescript\tsuspicious\t\t\tv1.12.0
@@ -579,17 +580,17 @@ no-useless-concat\teslint\tsuspicious\t\t🚧\tv0.4.2
 no-useless-constructor\teslint\tsuspicious\t\t💡\tv0.4.4
 no-useless-default-assignment💭\ttypescript\tcorrectness\t✅\t\tv1.49.0
 no-useless-empty-export\ttypescript\tcorrectness\t✅\t🛠️\tv0.4.4
-no-useless-error-capture-stack-trace\tunicorn\trestriction\t\t💡\tv1.20.0
-no-useless-escape\teslint\tcorrectness\t✅\t🛠️\tv0.0.5
+no-useless-error-capture-stack-trace\tunicorn\tsuspicious\t\t💡\tv1.20.0
+no-useless-escape\teslint\tcorrectness\t✅\t⚠️ 💡\tv0.0.5
 no-useless-fallback-in-spread\tunicorn\tcorrectness\t✅\t🛠️\tv0.0.16
 no-useless-iterator-to-array\tunicorn\tnursery\t\t🛠️ 💡\tv1.59.0
-no-useless-length-check\tunicorn\tcorrectness\t✅\t🚧\tv0.0.19
+no-useless-length-check\tunicorn\tcorrectness\t✅\t🛠️\tv0.0.19
 no-useless-promise-resolve-reject\tunicorn\tpedantic\t\t🛠️\tv0.0.18
 no-useless-rename\teslint\tcorrectness\t✅\t🛠️\tv0.2.14
 no-useless-return\teslint\tpedantic\t\t🚧\tv1.32.0
 no-useless-spread\tunicorn\tcorrectness\t✅\t⚠️ 🛠️\tv0.0.19
 no-useless-switch-case\tunicorn\tpedantic\t\t💡\tv0.0.18
-no-useless-undefined\tunicorn\tpedantic\t\t🛠️\tv0.6.1
+no-useless-undefined\tunicorn\tpedantic\t\t⚠️ 🛠 💡\tv0.6.1
 no-var\teslint\trestriction\t\t🛠️\tv0.1.1
 no-var-requires\ttypescript\trestriction\t\t\tv0.0.7
 no-void\teslint\trestriction\t\t💡\tv0.2.5
@@ -623,7 +624,7 @@ prefer-array-flat-map\tunicorn\tperf\t\t🛠️ 💡\tv0.0.14
 prefer-array-index-of\tunicorn\tstyle\t\t🚧\tv0.16.12
 prefer-array-some\tunicorn\tpedantic\t\t💡\tv0.0.18
 prefer-arrow-callback\teslint\tstyle\t\t🛠️\tv1.65.0
-prefer-as-const\ttypescript\tcorrectness\t✅\t🛠️\tv0.0.8
+prefer-as-const\ttypescript\tcorrectness\t✅\t🛠️ 💡\tv0.0.8
 prefer-at\tunicorn\tpedantic\t\t⚠️ 🛠 💡\tv1.20.0
 prefer-await-to-callbacks\tpromise\tstyle\t\t\tv0.9.10
 prefer-await-to-then\tpromise\tstyle\t\t\tv0.7.1
@@ -632,9 +633,9 @@ prefer-blob-reading-methods\tunicorn\tpedantic\t\t🚧\tv0.0.16
 prefer-called-exactly-once-with\tvitest\tstyle\t\t⚠️ 🛠️\tv1.58.0
 prefer-called-once\tvitest\tstyle\t\t🛠️\tv1.39.0
 prefer-called-times\tvitest\tstyle\t\t🛠️\tv1.35.0
-prefer-called-with\tjest\tstyle\t\t🛠️\tv0.2.5
-prefer-called-with\tvitest\tstyle\t\t🛠️\tv0.2.5
-prefer-catch\tpromise\tstyle\t\t🚧\tv0.15.14
+prefer-called-with\tjest\tstyle\t\t💡\tv0.2.5
+prefer-called-with\tvitest\tstyle\t\t💡\tv0.2.5
+prefer-catch\tpromise\tstyle\t\t💡\tv0.15.14
 prefer-class-fields\tunicorn\tstyle\t\t🛠️ 💡\tv1.20.0
 prefer-classlist-toggle\tunicorn\tstyle\t\t🛠️\tv1.20.0
 prefer-code-point\tunicorn\tpedantic\t\t⚠️ 🛠️\tv0.0.16
@@ -707,7 +708,7 @@ prefer-number-properties\tunicorn\trestriction\t\t⚠️ 🛠️\tv0.0.19
 prefer-numeric-literals\teslint\tstyle\t\t🛠️\tv0.7.0
 prefer-object-from-entries\tunicorn\tstyle\t\t🚧\tv0.16.12
 prefer-object-has-own\teslint\tstyle\t\t🛠️\tv0.11.0
-prefer-object-spread\teslint\tstyle\t\t🛠️\tv0.15.9
+prefer-object-spread\teslint\tstyle\t\t🛠️ 💡\tv0.15.9
 prefer-optional-catch-binding\tunicorn\tstyle\t\t🛠️\tv0.0.17
 prefer-optional-chain💭\ttypescript\tnursery\t\t⚠️ 🛠 💡\tv1.39.0
 prefer-promise-reject-errors\teslint\tpedantic\t\t\tv0.15.7
@@ -720,7 +721,7 @@ prefer-reduce-type-parameter💭\ttypescript\tstyle\t\t🛠️\tv1.12.0
 prefer-reflect-apply\tunicorn\tstyle\t\t💡\tv0.0.19
 prefer-regex-literals\teslint\tstyle\t\t🚧\tv1.64.0
 prefer-regexp-exec💭\ttypescript\tstyle\t\t\tv1.49.0
-prefer-regexp-test\tunicorn\tpedantic\t\t🛠️\tv0.0.16
+prefer-regexp-test\tunicorn\tpedantic\t\t🛠️ 💡\tv0.0.16
 prefer-response-static-json\tunicorn\tstyle\t\t💡\tv1.29.0
 prefer-rest-params\teslint\tstyle\t\t\tv0.15.4
 prefer-return-this-type💭\ttypescript\tstyle\t\t🛠️\tv1.12.0
@@ -733,7 +734,7 @@ prefer-spread\teslint\tstyle\t\t\tv0.0.17
 prefer-spread\tunicorn\tstyle\t\t🛠️\tv0.0.17
 prefer-spy-on\tjest\tstyle\t\t💡\tv0.2.14
 prefer-spy-on\tvitest\tstyle\t\t💡\tv0.2.14
-prefer-strict-boolean-matchers\tvitest\tstyle\t\t🛠️\tv1.57.0
+prefer-strict-boolean-matchers\tvitest\tstyle\t\t💡\tv1.57.0
 prefer-strict-equal\tjest\tstyle\t\t💡\tv0.2.13
 prefer-strict-equal\tvitest\tstyle\t\t💡\tv0.2.13
 prefer-string-raw\tunicorn\tstyle\t\t🛠️\tv0.12.0
@@ -746,13 +747,13 @@ prefer-structured-clone\tunicorn\tstyle\t\t💡\tv0.9.0
 prefer-tag-over-role\tjsx-a11y\tcorrectness\t\t\tv0.1.1
 prefer-template\teslint\tstyle\t\t🛠️\tv1.12.0
 prefer-ternary\tunicorn\tstyle\t\t🚧\tv1.50.0
-prefer-to-be\tjest\tstyle\t\t🛠️\tv0.2.14
-prefer-to-be\tvitest\tstyle\t\t🛠️\tv0.2.14
+prefer-to-be\tjest\tstyle\t\t💡\tv0.2.14
+prefer-to-be\tvitest\tstyle\t\t💡\tv0.2.14
 prefer-to-be-falsy\tvitest\tstyle\t\t💡\tv0.7.1
 prefer-to-be-object\tvitest\tstyle\t\t🛠️\tv0.9.2
 prefer-to-be-truthy\tvitest\tstyle\t\t💡\tv0.7.1
-prefer-to-contain\tjest\tstyle\t\t🛠️\tv0.2.14
-prefer-to-contain\tvitest\tstyle\t\t🛠️\tv0.2.14
+prefer-to-contain\tjest\tstyle\t\t💡\tv0.2.14
+prefer-to-contain\tvitest\tstyle\t\t💡\tv0.2.14
 prefer-to-have-been-called\tjest\tstyle\t\t🛠️\tv1.34.0
 prefer-to-have-been-called-times\tjest\tstyle\t\t🛠️\tv1.34.0
 prefer-to-have-been-called-times\tvitest\tstyle\t\t🛠️\tv1.34.0
@@ -761,7 +762,7 @@ prefer-to-have-length\tvitest\tstyle\t\t🛠️\tv0.2.13
 prefer-todo\tjest\tstyle\t\t🛠️\tv0.0.16
 prefer-todo\tvitest\tstyle\t\t🛠️\tv0.0.16
 prefer-top-level-await\tunicorn\tpedantic\t\t🚧\tv1.20.0
-prefer-ts-expect-error\ttypescript\tpedantic\t\t🛠️\tv0.2.11
+prefer-ts-expect-error\ttypescript\tpedantic\t\t💡\tv0.2.11
 prefer-type-error\tunicorn\tpedantic\t\t🛠️\tv0.0.16
 preserve-caught-error\teslint\tsuspicious\t\t🛠️\tv1.16.0
 preserve-manual-memoization\treact\tcorrectness\t\t\tv1.79.0
@@ -789,7 +790,7 @@ require-module-attributes\tunicorn\tstyle\t\t💡\tv1.35.0
 require-module-specifiers\tunicorn\tsuspicious\t\t🛠️\tv1.20.0
 require-number-to-fixed-digits-argument\tunicorn\tpedantic\t\t🛠️\tv0.0.15
 require-param\tjsdoc\tpedantic\t\t🚧\tv0.4.3
-require-param-description\tjsdoc\tpedantic\t\t🚧\tv0.4.4
+require-param-description\tjsdoc\tpedantic\t\t🛠️\tv0.4.4
 require-param-name\tjsdoc\tpedantic\t\t\tv0.4.3
 require-param-type\tjsdoc\tpedantic\t\t🛠️\tv0.4.4
 require-post-message-target-origin\tunicorn\tsuspicious\t\t💡\tv0.15.15
@@ -827,7 +828,7 @@ role-has-required-aria-props\tjsx-a11y\tcorrectness\t\t\tv0.2.0
 role-supports-aria-props\tjsx-a11y\tcorrectness\t\t\tv0.2.0
 rule-suppression\treact\trestriction\t\t\tv1.79.0
 rules-of-hooks\treact\tpedantic\t\t\tv0.3.3
-scope\tjsx-a11y\tcorrectness\t\t🛠️\tv0.0.19
+scope\tjsx-a11y\tcorrectness\t\t🛠️ 💡\tv0.0.19
 self-closing-comp\treact\tstyle\t\t🛠️\tv0.9.3
 set-state-in-effect\treact\tcorrectness\t\t\tv1.79.0
 set-state-in-render\treact\tcorrectness\t\t\tv1.79.0
@@ -872,7 +873,7 @@ valid-next-tick\tvue\tcorrectness\t\t🛠️\tv1.67.0
 valid-params\tpromise\tcorrectness\t\t\tv0.7.1
 valid-title\tjest\tcorrectness\t\t🛠️\tv0.0.14
 valid-title\tvitest\tcorrectness\t\t🛠️\tv0.0.14
-valid-typeof\teslint\tcorrectness\t✅\t🛠️\tv0.0.3
+valid-typeof\teslint\tcorrectness\t✅\t💡\tv0.0.3
 vars-on-top\teslint\tstyle\t\t\tv0.15.4
 void-dom-elements-no-children\treact\tcorrectness\t\t\tv0.2.11
 void-use-memo\treact\tcorrectness\t\t\tv1.79.0
