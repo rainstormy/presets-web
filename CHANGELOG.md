@@ -11,7 +11,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0), 
 - [MIT license](https://choosealicense.com/licenses/mit).
 - New peer dependency: `oxfmt >=0.80.0 <1.0.0`.
 - New peer dependency: `oxlint >=1.95.0 <2.0.0`.
-- New peer dependency: `oxlint-tsgolint >=7.0.2009`.
 - New peer dependency: `typescript >=7.0.2 <8.0.0`.
+- New optional peer dependency: `oxlint-tsgolint >=7.0.2009`. Not needed for Vite+ which bundles `tsrs` instead.
 
 [unreleased]: https://github.com/rainstormy/presets-web

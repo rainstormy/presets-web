@@ -55,6 +55,11 @@
 		"oxlint-tsgolint": ">=7.0.2009",
 		"typescript": ">=7.0.2 <8.0.0"
 	},
+	"peerDependenciesMeta": {
+		"oxlint-tsgolint": {
+			"optional": true
+		}
+	},
 	"devEngines": {
 		"packageManager": {
 			"name": "pnpm",
