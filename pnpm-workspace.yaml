@@ -8,7 +8,7 @@
 catalog:
   # Comet is a commit message linter.
   # https://github.com/rainstormy/comet
-  '@rainstormy/comet': 2.0.0-rc.2
+  '@rainstormy/comet': 2.1.2
 
   # Type definitions for the Node.js standard library.
   # https://nodejs.org/docs/latest/api
@@ -17,15 +17,15 @@ catalog:
 
   # Oxfmt is an opinionated code formatter.
   # https://oxc.rs/docs/guide/usage/formatter.html
-  oxfmt: 0.75.0
+  oxfmt: 0.80.0
 
   # Oxlint is a TypeScript linter.
   # https://oxc.rs/docs/guide/usage/linter.html
-  oxlint: 1.90.0
+  oxlint: 1.95.0
 
   # This Oxlint plugin provides type-aware linting rules.
   # https://github.com/oxc-project/tsgolint
-  oxlint-tsgolint: 7.0.2005
+  oxlint-tsgolint: 7.0.2009
 
   # publint is a linter of npm package manifests.
   # https://publint.dev/docs
@@ -38,19 +38,17 @@ catalog:
   # Vite+ is a unified toolchain and task runner for Oxfmt, Oxlint, tsdown, Vite, and Vitest.
   # It is also a version manager of Node.js and pnpm.
   # https://viteplus.dev
-  vite-plus: 1.4.0
-
-  # Vitest is a unit testing framework.
-  # It is also provided by Vite+, but IDE tooling (such as the test runner in IntelliJ IDEA) currently expects the Vitest CLI to exist on the PATH.
-  # https://vitest.dev
-  vitest: 5.0.3
+  vite-plus: 1.8.0
 
 # Let some packages bypass the minimum release age requirement to allow urgent security upgrades to be installed despite being less than 3 days old.
-minimumReleaseAgeExclude:
-  - '@rainstormy/comet@2.0.0-rc.2'
+minimumReleaseAgeExclude: []
 
 # Disallow all script execution during package installation.
 allowBuilds: {}
+
+# Expose the Vitest distribution provided by Vite+, allowing the test runner in IntelliJ IDEA to find the Vitest CLI and preserving imports from the `vitest` module.
+publicHoistPattern:
+  - vitest
 
 # Be very strict about third-party dependencies to reduce the risk of supply chain attacks.
 # https://pnpm.io/blog/2025/12/05/newsroom-npm-supply-chain-security
@@ -66,4 +64,3 @@ overrides:
   oxfmt: 'catalog:'
   oxlint: 'catalog:'
   oxlint-tsgolint: 'catalog:'
-  vitest: 'catalog:'

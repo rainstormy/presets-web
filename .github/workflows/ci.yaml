@@ -59,7 +59,7 @@ jobs:
           persist-credentials: false
         #
       - name: Verify the commit messages (Comet)
-        uses: rainstormy/comet@566ac6e08ed0ab3637ff2d6aa99b7f20a679f1b8 # v2.0.0-rc.2
+        uses: rainstormy/comet@b8bf259cc9a38cd2c50351f04bc91edd55414b9f # v2.1.2
         with:
           github-token: ${{ github.token }}
           config-path: .github/comet.jsonc
