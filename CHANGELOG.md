@@ -9,6 +9,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0), 
 ## [Unreleased]
 ### Added
 - [MIT license](https://choosealicense.com/licenses/mit).
+- New config helpers: `defineOxfmtConfig()` and `defineOxlintConfig()`.
+- New Oxfmt preset: `oxfmtPreset()`.
+- New Oxlint preset: `oxlintPreset()`.
+- New Oxlint preset: `oxlintReactPreset()`.
+- New Oxlint preset: `oxlintNextjsPreset()`.
+- New Oxlint preset: `oxlintReactRouterPreset()`.
+- New Oxlint preset: `oxlintStorybookPreset()`.
+- New Oxlint helpers: `oxlintNoUnusedVarsOptions()` and `oxlintRestrictedImportPatterns()`.
+- New TypeScript preset: `@rainstormy/presets-web/typescript`.
 - New peer dependency: `oxfmt >=0.80.0 <1.0.0`.
 - New peer dependency: `oxlint >=1.95.0 <2.0.0`.
 - New peer dependency: `typescript >=7.0.2 <8.0.0`.
