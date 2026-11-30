@@ -8,7 +8,7 @@
 catalog:
   # Comet is a commit message linter.
   # https://github.com/rainstormy/comet
-  '@rainstormy/comet': 2.0.0-rc.2
+  '@rainstormy/comet': 2.1.2
 
   # Type definitions for the Node.js standard library.
   # https://nodejs.org/docs/latest/api
@@ -41,8 +41,7 @@ catalog:
   vite-plus: 1.8.0
 
 # Let some packages bypass the minimum release age requirement to allow urgent security upgrades to be installed despite being less than 3 days old.
-minimumReleaseAgeExclude:
-  - '@rainstormy/comet@2.0.0-rc.2'
+minimumReleaseAgeExclude: []
 
 # Disallow all script execution during package installation.
 allowBuilds: {}

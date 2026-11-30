@@ -211,8 +211,8 @@ settings:
 catalogs:
   default:
     '@rainstormy/comet':
-      specifier: 2.0.0-rc.2
-      version: 2.0.0-rc.2
+      specifier: 2.1.2
+      version: 2.1.2
     '@types/node':
       specifier: 24.19.2
       version: 24.19.2
@@ -237,7 +237,7 @@ importers:
     devDependencies:
       '@rainstormy/comet':
         specifier: 'catalog:'
-        version: 2.0.0-rc.2
+        version: 2.1.2
       '@types/node':
         specifier: 'catalog:'
         version: 24.19.2
@@ -582,8 +582,8 @@ packages:
     resolution: {integrity: sha512-4EDEmvxWtgsCnnVeBvtFIFZtUhPPt1+bA9JrSwU4Sa//6oKtzCSlGGXYJr44OD9aGISymbieJ4mCKHUygUDU+g==}
     engines: {node: '>=18'}
 
-  '@rainstormy/comet@2.0.0-rc.2':
-    resolution: {integrity: sha512-vFiXvrI37Xrp2RPHMlAYX8zU3KtBYagDPX3md5v30jlpueiBE91r0Hjd/ywYNIT7Qo4fYNKtz2zCd6hcmy/wlA==}
+  '@rainstormy/comet@2.1.2':
+    resolution: {integrity: sha512-Xn3MCakpUJmZg9NzhxxysNY+VFMuZxG0apTeCr6buu7AQKBGyvMMwRS9LmNbJTLdQHuWiO4eF0+sMD61It/B4g==}
     hasBin: true
 
   '@testing-library/dom@10.4.2':
@@ -1676,7 +1676,7 @@ snapshots:
     dependencies:
       tinyexec: 1.4.0
 
-  '@rainstormy/comet@2.0.0-rc.2': {}
+  '@rainstormy/comet@2.1.2': {}
 
   '@testing-library/dom@10.4.2':
     dependencies:
